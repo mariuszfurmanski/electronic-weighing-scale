@@ -84,6 +84,17 @@ The enclosure includes a front control panel, an OLED display, a power switch an
 </p>
 
 ## Firmware and Signal Processing
+The firmware source code is available in the
+[firmware directory](firmware/).
+
+### Required Libraries
+
+- Arduino
+- Wire
+- HX711
+- Adafruit GFX
+- Adafruit SSD1306
+- Preferences
 
 The firmware was developed using C++ and the Arduino framework.
 
