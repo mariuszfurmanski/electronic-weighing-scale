@@ -52,6 +52,13 @@ The project combines embedded systems, PCB design, mechanical construction and d
 
 The electrical schematic and PCB layout were prepared using KiCad. Manufacturing files were generated for PCB production, followed by component assembly and hardware integration.
 
+The original KiCad design files are available in the
+[hardware directory](hardware/).
+
+- [Electrical schematic](hardware/Waga%20elektryczna.kicad_sch)
+- [PCB layout](hardware/Waga%20elektryczna.kicad_pcb)
+- [KiCad project](hardware/Waga%20elektryczna.kicad_pro)
+
 ### Electrical Schematic
 
 <p align="center">
