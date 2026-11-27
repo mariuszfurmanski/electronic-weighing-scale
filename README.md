@@ -1,20 +1,4 @@
 
-## My Contribution
-
-As part of a two-person engineering team, I was responsible for:
-
-- Electronic component selection
-- Electrical schematic design in KiCad
-- PCB layout design and trace routing
-- Preparation of PCB manufacturing files
-- PCB manufacturing order
-- Microcontroller firmware development in C++
-- Implementation of digital signal filtering
-- Weighing system calibration
-- Functional testing and validation
-- Preparation of technical documentation
-
-
 # Electronic Weighing Scale
 
 A functional electronic weighing scale developed as a university engineering project at Poznan University of Technology (2025–2026).
@@ -44,7 +28,7 @@ The project combines embedded systems, PCB design, mechanical construction and d
 | ESP8266-12E | Microcontroller |
 | HX711 | Load cell amplifier and ADC |
 | Load cell | 1 kg capacity |
-| SSD1306 OLED | 0.96-inch, 128 x 64 display |
+| SSD1306 OLED | 0.96-inch, 128 × 64 display |
 | L78L33 | 3.3 V voltage regulator |
 | Custom PCB | Designed in KiCad |
 
@@ -52,8 +36,7 @@ The project combines embedded systems, PCB design, mechanical construction and d
 
 The electrical schematic and PCB layout were prepared using KiCad. Manufacturing files were generated for PCB production, followed by component assembly and hardware integration.
 
-The original KiCad design files are available in the
-[hardware directory](hardware/).
+The original KiCad design files are available in the [hardware directory](hardware/).
 
 - [Electrical schematic](hardware/Waga%20elektryczna.kicad_sch)
 - [PCB layout](hardware/Waga%20elektryczna.kicad_pcb)
@@ -71,6 +54,15 @@ The original KiCad design files are available in the
   <img src="images/pcb-layout.png" width="700" alt="PCB layout">
 </p>
 
+### PCB Manufacturing
+
+PCB manufacturing files were generated using KiCad and prepared for external PCB fabrication.
+
+- [Gerber and drill files](manufacturing/Waga_elektryczna.zip)
+- [Bill of Materials (BOM)](manufacturing/bom.csv)
+- [Component positions](manufacturing/positions.csv)
+- [Component designators](manufacturing/designators.csv)
+
 ## Mechanical Design
 
 The mechanical structure consists of a 3D-printed enclosure, an aluminium weighing platform and an integrated load cell.
@@ -84,17 +76,6 @@ The enclosure includes a front control panel, an OLED display, a power switch an
 </p>
 
 ## Firmware and Signal Processing
-The firmware source code is available in the
-[firmware directory](firmware/).
-
-### Required Libraries
-
-- Arduino
-- Wire
-- HX711
-- Adafruit GFX
-- Adafruit SSD1306
-- Preferences
 
 The firmware was developed using C++ and the Arduino framework.
 
@@ -106,7 +87,22 @@ The measurement processing pipeline includes:
 4. Weight conversion and display quantization
 5. OLED display update
 
-The system also supports calibration and tare functionality.
+The system also supports calibration via the serial interface, persistent calibration storage and tare functionality.
+
+### Source Code
+
+- [Weighing scale firmware (.ino)](firmware/weighing-scale/weighing-scale.ino)
+
+### Software Dependencies
+
+- Arduino framework
+- Wire
+- HX711
+- Adafruit GFX
+- Adafruit SSD1306
+- Preferences
+
+The published firmware was recovered from the original project documentation. Its compatibility with the documented microcontroller has not been independently reverified.
 
 ## My Contribution
 
@@ -117,7 +113,7 @@ As part of a two-person engineering team, I was responsible for:
 - PCB layout design and trace routing
 - Preparation of PCB manufacturing files
 - PCB manufacturing order
-- Microcontroller firmware development
+- Microcontroller firmware development in C++
 - Implementation of digital signal filtering
 - Weighing system calibration
 - Functional testing
@@ -129,6 +125,8 @@ A functional hardware prototype was successfully assembled and tested.
 
 The final device provides weight measurement in grams, digital signal filtering and real-time visualization of measurement results.
 
+The physical prototype remains operational and is still in use.
+
 ## Technologies
 
 - ESP8266
@@ -139,14 +137,6 @@ The final device provides weight measurement in grams, digital signal filtering 
 - I2C
 - Digital Signal Processing
 
-## Documentation
-
-The original university project report is available
-in Polish and includes the hardware design,
-firmware description and implementation details.
-
-- [Technical report (PDF, Polish)](documentation/project-report.pdf)
-
 ## Project Information
 
 | | |
@@ -156,4 +146,10 @@ firmware description and implementation details.
 | Course | Microprocessor Controllers |
 | Academic year | 2025/2026 |
 | Project type | Two-person team project |
-| Status | Completed |
+| Status | Completed – functional prototype |
+
+## Documentation
+
+The original university project report is available in Polish and includes the hardware design, firmware description and implementation details.
+
+- [Technical report (PDF, Polish)](documentation/project-report.pdf)
