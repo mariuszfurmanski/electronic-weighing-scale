@@ -139,6 +139,14 @@ The final device provides weight measurement in grams, digital signal filtering 
 - I2C
 - Digital Signal Processing
 
+## Documentation
+
+The original university project report is available
+in Polish and includes the hardware design,
+firmware description and implementation details.
+
+- [Technical report (PDF, Polish)](documentation/project-report.pdf)
+
 ## Project Information
 
 | | |
